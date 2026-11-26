@@ -74,6 +74,11 @@ kr3-responsive-shop/
 
 Фото для Open Graph-превью: [Unsplash](https://unsplash.com/photos/VlgJiE4KQKg).
 
+## Ссылки
+
+- [Репозиторий GitHub](https://github.com/ashurvel-rgb/kr3-responsive-shop)
+- [Опубликованный сайт GitHub Pages](https://ashurvel-rgb.github.io/kr3-responsive-shop/)
+
 ## Автор
 
 - ФИО: Велиханов Ашурбег Мадрудинович
